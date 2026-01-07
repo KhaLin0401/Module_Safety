@@ -1,0 +1,127 @@
+Change Component Footprint: Designator=C? Old Footprint=WCAP-ATLI_D13H25 New Footprint=tu tantalum smd7343
+Change Component Comment : Designator=C? Old Comment=860080678021 New Comment=100uF
+Change Managed Component Library Link : Designator=C? Old VaultGUID=B7D15EC3-160A-466F-A46C-7801FE6295A7 New VaultGUID= Old ItemGUID=ACE2EA25-AB78-4442-A7D4-69F2DE9738A3 New ItemGUID= Old RevisionGUID=49FA07A0-28FB-44CF-84DF-7A54F5B11CBD New RevisionGUID=
+Change component parameters: Designator = "C?" ("C?"); Footprint = "WCAP-ATLI_D13H25"; UniqueID = "\KOLPZECB" ("\KOLPZECB")
+Change component parameters (AddParameter): Name = "Chung_Loai"; Value = "Dán"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Don_Vi"; Value = "Con"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Kieu_Chan"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ma_Hang"; Value = "MH002346"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "So_Chan"; Value = "2"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ten_Linh_Kien"; Value = "T? tantalum 107C-100uF 16V SMD7343"; VariantName = "[No Variations]"
+Added Component: Designator=C?(tu nhom 6.3 (d))
+Add component (AddParameter): Name = "Chung_Loai"; Value = "Dán"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Don_Vi"; Value = "Con"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kieu_Chan"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ma_Hang"; Value = "MH002227"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "So_Chan"; Value = "2"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ten_Linh_Kien"; Value = "T? Nhôm 220uF 16V 6.3x7.7MM"; VariantName = "[No Variations]"
+Added Component: Designator=D?(JCET-SMB-2_M)
+Add component (AddParameter): Name = "Datasheet URL"; Value = "http://wiki.seeedstudio.com/images/3/3f/0310130P1.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Datasheet Version"; Value = "41395.0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "JCET"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer URL"; Value = "http://www.cj-elec.com/"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package Description"; Value = "2-Pin Surface Mount Device, Body 4.315 x 3.62 mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package Reference"; Value = "SMB-2"; VariantName = "[No Variations]"
+Added Component: Designator=F?(FP-MF-NSMF200-2-MFG)
+Add component (AddParameter): Name = "Ambient Temperature Range High"; Value = "+85°C"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ambient Temperature Range Low"; Value = "-40°C"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Automotive"; Value = "Yes"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Automotive Grade"; Value = "Grade 3"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Category"; Value = "Fuse"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2Description"; Value = "Datasheet"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2URL"; Value = "https://bourns.com/docs/product-datasheets/mfnsmf.pdf?sfvrsn=39c76af6_14"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Current Rating"; Value = "100A"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Device Class L1"; Value = "Circuit Protection"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Device Class L2"; Value = "PTC Resettable Fuses"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Device Class L3"; Value = "unset"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Digikey Description"; Value = "PTC RESET FUSE 6V 2A 1206"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "1.6mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Hold Current"; Value = "2A"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ipc Land Pattern Name"; Value = "CAPC325160X115"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Lead Free"; Value = "Yes"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Bourns Inc."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer Part Number"; Value = "MF-NSMF200-2"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mouser Description"; Value = "Resettable Fuses - PPTC 2V 6V 0.02ohm (R)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Octopart"; Value = "https://octopart.com/mf-nsmf200-2-bourns-90790"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "MF-NSMF200-2"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Resistance"; Value = "85mO"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "RoHS"; Value = "TRUE"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Temperature"; Value = "-40°C to +85°C"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Temperature Range High"; Value = "+85°C"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Temperature Range Low"; Value = "-40°C"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Trip Current"; Value = "4A"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Trip Time"; Value = "1s"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "85mO"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Voltage Rating"; Value = "6V"; VariantName = "[No Variations]"
+Added Component: Designator=L?(FP-CDRH104R-MFG)
+Add component (AddParameter): Name = "Case/Package"; Value = "Nonstandard"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Core Material"; Value = "Ferrite"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Current Rating"; Value = "5.4A"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "DC Current"; Value = "5.4A"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "DC Resistance (DCR)"; Value = "22mR"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Depth"; Value = "10.3mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "4mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height - Seated (Max)"; Value = "0.157inch"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Inductance"; Value = "5.2uH"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Lead Free"; Value = "Lead Free"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Length"; Value = "10.5mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Max DC Current"; Value = "5.4A"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Max Operating Temperature"; Value = "100°C"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Military Standard"; Value = "Not"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Min Operating Temperature"; Value = "-40°C"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mount"; Value = "Surface Mount"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package Quantity"; Value = "1"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "Tape and Reel"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Radiation Hardening"; Value = "No"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Rated Current-Max"; Value = "5.5A"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Saturation Current"; Value = "5.6A"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Series"; Value = "CDRH"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Shielding"; Value = "Shielded"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Termination"; Value = "SMD/SMT"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Test Frequency"; Value = "100kHz"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "30%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Width"; Value = "0.394inch"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=GND Pin=C?-1
+Added Pin To Net: NetName=GND Pin=C?-2
+Added Pin To Net: NetName=GND Pin=C?-2
+Added Pin To Net: NetName=GND Pin=D?-1
+Added Pin To Net: NetName=5V Pin=F?-2
+Added Pin To Net: NetName=GND Pin=U?-3
+Added Pin To Net: NetName=GND Pin=U?-5
+Added Pin To Net: NetName=GND Pin=U?-6
+Added Pin To Net: NetName=NetC?_1 Pin=C?-1
+Added Pin To Net: NetName=NetC?_1 Pin=C?-2
+Added Pin To Net: NetName=NetC?_1 Pin=F?-1
+Added Pin To Net: NetName=NetC?_1 Pin=L?-2
+Added Pin To Net: NetName=NetC?_1 Pin=U?-4
+Added Net: Name=NetC?_1
+Added Pin To Net: NetName=NetD?_2 Pin=D?-2
+Added Pin To Net: NetName=NetD?_2 Pin=L?-1
+Added Pin To Net: NetName=NetD?_2 Pin=U?-2
+Added Net: Name=NetD?_2
+Added Pin To Net: NetName=VIN Pin=C?-1
+Added Pin To Net: NetName=VIN Pin=U?-1
+Added Net: Name=VIN
+Change Class Name : Old Net Name=Power New Net Name=Controller
+Added Class: Name=Power
+Added Member To Class: ClassName=Controller Member=Component C? 100nF
+Added Member To Class: ClassName=Controller Member=Component C? 20pF
+Added Member To Class: ClassName=Controller Member=Component C? 20pF
+Added Member To Class: ClassName=Controller Member=Component C? 20pF
+Added Member To Class: ClassName=Controller Member=Component C? 20pF
+Added Member To Class: ClassName=Controller Member=Component C? 100nF
+Added Member To Class: ClassName=Controller Member=Component C? 100nF
+Added Member To Class: ClassName=Controller Member=Component C? 20pF
+Added Member To Class: ClassName=Controller Member=Component C? 100nF
+Added Member To Class: ClassName=Controller Member=Component H? SWD
+Added Member To Class: ClassName=Controller Member=Component JP? JP 2x3 2.54
+Added Member To Class: ClassName=Controller Member=Component LED? LED 3mm
+Added Member To Class: ClassName=Controller Member=Component R? 100k
+Added Member To Class: ClassName=Controller Member=Component R? 1M
+Added Member To Class: ClassName=Controller Member=Component R? 10k
+Added Member To Class: ClassName=Controller Member=Component R? 1M
+Added Member To Class: ClassName=Controller Member=Component R? 100k
+Added Member To Class: ClassName=Controller Member=Component SW? FLASH
+Added Member To Class: ClassName=Controller Member=Component U? STM32F103C8T6
+Added Member To Class: ClassName=Controller Member=Component Y? ABLS2-8.000MHZ-D4Y-T
+Added Member To Class: ClassName=Controller Member=Component Y? ABS25-32.768KHZ-T

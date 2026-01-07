@@ -1,0 +1,14 @@
+Added Component: Designator=J6(KF128-5.08-3P)
+Added Component: Designator=J7(KF128-5.08-3P)
+Added Pin To Net: NetName=NO1 Pin=J6-1
+Added Pin To Net: NetName=COM1 Pin=J6-2
+Added Pin To Net: NetName=NC1 Pin=J6-3
+Added Pin To Net: NetName=NO2 Pin=J7-1
+Added Pin To Net: NetName=COM2 Pin=J7-2
+Added Pin To Net: NetName=NC2 Pin=J7-3
+Add Class: Class already exists: Designator
+Add Class: Class already exists: Designator
+Add Class: Class already exists: Designator
+Add Class: Class already exists: Designator
+Added Member To Class: ClassName=Designator Member=Component J6 KF128-3P
+Added Member To Class: ClassName=Designator Member=Component J7 KF128-3P

@@ -1,0 +1,3 @@
+Removed Member From Class: ClassName=POWER Member=G?
+Added Component: Designator=G1(GND_Startpoint)
+Added Member To Class: ClassName=POWER Member=Component G1 GROUND_Startpoint

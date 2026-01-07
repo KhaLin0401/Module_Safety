@@ -1,0 +1,8 @@
+Change Component Footprint: Designator=C9 Old Footprint=tu gom New Footprint=tu 0805
+Change component parameters: Designator = "C9" ("C9"); Footprint = "tu gom"; UniqueID = "\AGGZYHFZ\TZRQZFVZ" ("\AGGZYHFZ\TZRQZFVZ")
+Change component parameters (AddParameter): Name = "Chung_Loai"; Value = "Dán"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Don_Vi"; Value = "Con"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Kieu_Chan"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ma_Hang"; Value = "MH004558"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "So_Chan"; Value = "2"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ten_Linh_Kien"; Value = "T? 0805 20P 10% 50V"; VariantName = "[No Variations]"

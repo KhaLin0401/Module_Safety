@@ -1,0 +1,4 @@
+Removed Pin From Net: NetName=BTN_LEFT Pin=U1-29
+Removed Pin From Net: NetName=BTN_CONFIRM Pin=U1-31
+Added Pin To Net: NetName=BTN_CONFIRM Pin=U1-29
+Added Pin To Net: NetName=BTN_LEFT Pin=U1-31

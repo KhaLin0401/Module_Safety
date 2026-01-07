@@ -1,0 +1,28 @@
+Removed Pin From Net: NetName=Vin_safe Pin=D4-3
+Removed Pin From Net: NetName=Vin_safe Pin=D5-2
+Removed Pin From Net: NetName=Vin_safe Pin=D10-3
+Removed Pin From Net: NetName=Vin_safe Pin=D11-2
+Removed Pin From Net: NetName=Vin_safe Pin=D12-3
+Removed Pin From Net: NetName=Vin_safe Pin=D15-2
+Removed Pin From Net: NetName=Vin_safe Pin=R13-2
+Removed Pin From Net: NetName=Vin_safe Pin=R14-1
+Removed Pin From Net: NetName=Vin_safe Pin=R34-2
+Removed Pin From Net: NetName=Vin_safe Pin=R35-1
+Removed Pin From Net: NetName=Vin_safe Pin=R39-2
+Removed Pin From Net: NetName=Vin_safe Pin=R40-1
+Change Net Name : Old Net Name=Vin_safe New Net Name=NetD8_3
+Added Pin To Net: NetName=NetD4_3 Pin=D4-3
+Added Pin To Net: NetName=NetD4_3 Pin=D5-2
+Added Pin To Net: NetName=NetD4_3 Pin=R13-2
+Added Pin To Net: NetName=NetD4_3 Pin=R14-1
+Added Net: Name=NetD4_3
+Added Pin To Net: NetName=NetD10_3 Pin=D10-3
+Added Pin To Net: NetName=NetD10_3 Pin=D11-2
+Added Pin To Net: NetName=NetD10_3 Pin=R34-2
+Added Pin To Net: NetName=NetD10_3 Pin=R35-1
+Added Net: Name=NetD10_3
+Added Pin To Net: NetName=NetD12_3 Pin=D12-3
+Added Pin To Net: NetName=NetD12_3 Pin=D15-2
+Added Pin To Net: NetName=NetD12_3 Pin=R39-2
+Added Pin To Net: NetName=NetD12_3 Pin=R40-1
+Added Net: Name=NetD12_3

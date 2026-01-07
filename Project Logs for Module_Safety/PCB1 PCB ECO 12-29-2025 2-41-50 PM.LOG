@@ -1,0 +1,69 @@
+Removed Pin From Net: NetName=GND Pin=C1-2
+Removed Pin From Net: NetName=GND Pin=C2-1
+Removed Pin From Net: NetName=GND Pin=C3-2
+Removed Pin From Net: NetName=GND Pin=C4-2
+Removed Pin From Net: NetName=GND Pin=C5-2
+Removed Pin From Net: NetName=GND Pin=C6-2
+Removed Pin From Net: NetName=GND Pin=C7-2
+Removed Pin From Net: NetName=GND Pin=C8-2
+Removed Pin From Net: NetName=GND Pin=C9-2
+Removed Pin From Net: NetName=GND Pin=C10-2
+Removed Pin From Net: NetName=5V Pin=C38-1
+Removed Pin From Net: NetName=DGND Pin=C38-2
+Removed Pin From Net: NetName=GND Pin=H1-1
+Removed Pin From Net: NetName=SWCLK Pin=H1-2
+Removed Pin From Net: NetName=SWDIO Pin=H1-3
+Removed Pin From Net: NetName=3V3 Pin=H1-4
+Removed Pin From Net: NetName=GND Pin=JP1-3
+Removed Pin From Net: NetName=GND Pin=JP1-4
+Removed Pin From Net: NetName=GND Pin=R4-2
+Removed Pin From Net: NetName=GND Pin=SW1-1
+Removed Pin From Net: NetName=GND Pin=U1-8
+Removed Pin From Net: NetName=GND Pin=U1-23
+Removed Pin From Net: NetName=GND Pin=U1-35
+Removed Pin From Net: NetName=GND Pin=U1-47
+Removed Member From Class: ClassName=I2C_Device Member=C38
+Removed Member From Class: ClassName=Controller Member=H1
+Added Component: Designator=C?(tu 0805)
+Add component (AddParameter): Name = "Chung_Loai"; Value = "Dán"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Don_Vi"; Value = "Con"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kieu_Chan"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ma_Hang"; Value = "MH004551"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "So_Chan"; Value = "2"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ten_Linh_Kien"; Value = "T? 0805 104-100nF 10% 50V"; VariantName = "[No Variations]"
+Added Component: Designator=XH?(XH4/2.54mm/180)
+Added Pin To Net: NetName=DGND Pin=C1-2
+Added Pin To Net: NetName=DGND Pin=C2-1
+Added Pin To Net: NetName=DGND Pin=C3-2
+Added Pin To Net: NetName=DGND Pin=C4-2
+Added Pin To Net: NetName=DGND Pin=C5-2
+Added Pin To Net: NetName=DGND Pin=C6-2
+Added Pin To Net: NetName=DGND Pin=C7-2
+Added Pin To Net: NetName=DGND Pin=C8-2
+Added Pin To Net: NetName=DGND Pin=C9-2
+Added Pin To Net: NetName=DGND Pin=C10-2
+Added Pin To Net: NetName=5V Pin=C?-1
+Added Pin To Net: NetName=DGND Pin=C?-2
+Added Pin To Net: NetName=DGND Pin=JP1-3
+Added Pin To Net: NetName=DGND Pin=JP1-4
+Added Pin To Net: NetName=DGND Pin=R4-2
+Added Pin To Net: NetName=DGND Pin=SW1-1
+Added Pin To Net: NetName=DGND Pin=U1-8
+Added Pin To Net: NetName=DGND Pin=U1-23
+Added Pin To Net: NetName=DGND Pin=U1-35
+Added Pin To Net: NetName=SCL Pin=U1-42
+Added Pin To Net: NetName=SDA Pin=U1-43
+Added Pin To Net: NetName=DGND Pin=U1-47
+Added Pin To Net: NetName=PA3/U2_RX Pin=U8-2
+Added Pin To Net: NetName=PA2/U2_TX Pin=U8-3
+Added Pin To Net: NetName=SWCLK Pin=XH?-1
+Added Pin To Net: NetName=SWDIO Pin=XH?-2
+Added Pin To Net: NetName=DGND Pin=XH?-3
+Added Pin To Net: NetName=3V3 Pin=XH?-4
+Change Class Name : Old Net Name=Controller New Net Name=Designator
+Change Class Name : Old Net Name=I2C_Device New Net Name=Designator
+Change Class Name : Old Net Name=Input_Relay New Net Name=Designator
+Change Class Name : Old Net Name=Power New Net Name=Designator
+Change Class Name : Old Net Name=RS485_Comm New Net Name=Designator
+Added Member To Class: ClassName=Designator Member=Component C? 104
+Added Member To Class: ClassName=Designator Member=Component XH? XH4

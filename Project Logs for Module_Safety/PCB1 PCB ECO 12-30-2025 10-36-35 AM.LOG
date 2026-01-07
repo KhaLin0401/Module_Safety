@@ -1,0 +1,5 @@
+Change Class Name : Old Net Name=Designator New Net Name=IO
+Added Class: Name=CONTROLLER
+Added Class: Name=I2C
+Added Class: Name=POWER
+Added Class: Name=RS485

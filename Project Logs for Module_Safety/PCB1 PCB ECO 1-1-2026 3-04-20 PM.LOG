@@ -1,0 +1,3 @@
+Added Pin To Net: NetName=PGND Pin=G1-1
+Added Pin To Net: NetName=DGND Pin=G1-2
+Added Pin To Net: NetName=AGND Pin=G1-3

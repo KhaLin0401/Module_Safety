@@ -1,0 +1,148 @@
+Removed Pin From Net: NetName=5V Pin=C37-1
+Removed Pin From Net: NetName=DGND Pin=C37-2
+Removed Pin From Net: NetName=DGND Pin=C39-2
+Removed Pin From Net: NetName=BTN_RIGHT Pin=C40-1
+Removed Pin From Net: NetName=DGND Pin=C40-2
+Removed Pin From Net: NetName=BTN_CONFIRM Pin=C42-1
+Removed Pin From Net: NetName=DGND Pin=C42-2
+Removed Pin From Net: NetName=SDA Pin=JP2-1
+Removed Pin From Net: NetName=SCL Pin=JP2-2
+Removed Pin From Net: NetName=DGND Pin=JP2-3
+Removed Pin From Net: NetName=5V Pin=JP2-4
+Removed Pin From Net: NetName=3V3 Pin=L3-1
+Removed Pin From Net: NetName=PGND Pin=R4-2
+Removed Pin From Net: NetName=PGND Pin=R7-2
+Removed Pin From Net: NetName=PGND Pin=R48-2
+Removed Pin From Net: NetName=3V3 Pin=R49-2
+Removed Pin From Net: NetName=BTN_RIGHT Pin=R62-1
+Removed Pin From Net: NetName=3V3 Pin=R62-2
+Removed Pin From Net: NetName=BTN_CONFIRM Pin=R63-1
+Removed Pin From Net: NetName=3V3 Pin=R63-2
+Removed Pin From Net: NetName=DGND Pin=SW2-1
+Removed Pin From Net: NetName=DGND Pin=SW3-1
+Removed Pin From Net: NetName=BTN_RIGHT Pin=SW3-2
+Removed Pin From Net: NetName=DGND Pin=SW4-1
+Removed Pin From Net: NetName=BTN_CONFIRM Pin=SW4-2
+Removed Member From Class: ClassName=I2C Member=C37
+Removed Member From Class: ClassName=CONTROLLER Member=C39
+Removed Member From Class: ClassName=CONTROLLER Member=C40
+Removed Member From Class: ClassName=CONTROLLER Member=C42
+Removed Member From Class: ClassName=I2C Member=JP2
+Removed Member From Class: ClassName=CONTROLLER Member=L3
+Removed Member From Class: ClassName=CONTROLLER Member=L4
+Removed Member From Class: ClassName=CONTROLLER Member=L5
+Removed Member From Class: ClassName=CONTROLLER Member=R?
+Removed Member From Class: ClassName=CONTROLLER Member=SW2
+Removed Member From Class: ClassName=CONTROLLER Member=SW3
+Removed Member From Class: ClassName=CONTROLLER Member=SW4
+Change Component Comment : Designator=R4 Old Comment=10k New Comment=1k
+Change Component Comment : Designator=R7 Old Comment=10k New Comment=1k
+Change Component Comment : Designator=R49 Old Comment=10k New Comment=1k
+Change Component Comment : Designator=R62 Old Comment=10k New Comment=1k
+Change Component Comment : Designator=R63 Old Comment=10k New Comment=1k
+Change Component Designator: OldDesignator=R? NewDesignator=R48
+Change component parameters: Designator = "R4" ("R4"); Footprint = "tro smd 0805"; UniqueID = "\AGGZYHFZ\JDDYIJCJ" ("\AGGZYHFZ\JDDYIJCJ")
+Change component parameters (AddParameter): Name = "Chung_Loai"; Value = "Dán"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Don_Vi"; Value = "Con"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Kieu_Chan"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ma_Hang"; Value = "MH005468"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "So_Chan"; Value = "2"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ten_Linh_Kien"; Value = "Tr? 0805 1% 1k"; VariantName = "[No Variations]"
+Change component parameters: Designator = "R7" ("R7"); Footprint = "tro smd 0805"; UniqueID = "\AGGZYHFZ\IMPXQVCS" ("\AGGZYHFZ\IMPXQVCS")
+Change component parameters (AddParameter): Name = "Chung_Loai"; Value = "Dán"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Don_Vi"; Value = "Con"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Kieu_Chan"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ma_Hang"; Value = "MH005468"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "So_Chan"; Value = "2"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ten_Linh_Kien"; Value = "Tr? 0805 1% 1k"; VariantName = "[No Variations]"
+Change component parameters: Designator = "R49" ("R49"); Footprint = "tro smd 0805"; UniqueID = "\AGGZYHFZ\IECKGUHW" ("\AGGZYHFZ\IECKGUHW")
+Change component parameters (AddParameter): Name = "Chung_Loai"; Value = "Dán"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Don_Vi"; Value = "Con"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Kieu_Chan"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ma_Hang"; Value = "MH005468"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "So_Chan"; Value = "2"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ten_Linh_Kien"; Value = "Tr? 0805 1% 1k"; VariantName = "[No Variations]"
+Change component parameters: Designator = "R62" ("R62"); Footprint = "tro smd 0805"; UniqueID = "\AGGZYHFZ\VJQZSCME" ("\AGGZYHFZ\VJQZSCME")
+Change component parameters (AddParameter): Name = "Chung_Loai"; Value = "Dán"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Don_Vi"; Value = "Con"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Kieu_Chan"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ma_Hang"; Value = "MH005468"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "So_Chan"; Value = "2"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ten_Linh_Kien"; Value = "Tr? 0805 1% 1k"; VariantName = "[No Variations]"
+Change component parameters: Designator = "R63" ("R63"); Footprint = "tro smd 0805"; UniqueID = "\AGGZYHFZ\SDYRUMRS" ("\AGGZYHFZ\SDYRUMRS")
+Change component parameters (AddParameter): Name = "Chung_Loai"; Value = "Dán"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Don_Vi"; Value = "Con"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Kieu_Chan"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ma_Hang"; Value = "MH005468"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "So_Chan"; Value = "2"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ten_Linh_Kien"; Value = "Tr? 0805 1% 1k"; VariantName = "[No Variations]"
+Added Component: Designator=J8(IDC2.54-10P)
+Added Component: Designator=Q7(SOT-23)
+Add component (AddParameter): Name = "Value"; Value = "C9014"; VariantName = "[No Variations]"
+Added Component: Designator=Q8(SOT-23)
+Add component (AddParameter): Name = "Value"; Value = "C9014"; VariantName = "[No Variations]"
+Added Component: Designator=Q9(SOT-23)
+Add component (AddParameter): Name = "Value"; Value = "C9014"; VariantName = "[No Variations]"
+Added Component: Designator=R3(tro smd 0805)
+Add component (AddParameter): Name = "Chung_Loai"; Value = "Dán"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Don_Vi"; Value = "Con"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kieu_Chan"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ma_Hang"; Value = "MH005468"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "So_Chan"; Value = "2"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ten_Linh_Kien"; Value = "Tr? 0805 1% 1k"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=5V Pin=J8-1
+Added Pin To Net: NetName=DGND Pin=J8-2
+Added Pin To Net: NetName=SCL Pin=J8-3
+Added Pin To Net: NetName=SDA Pin=J8-4
+Added Pin To Net: NetName=DGND Pin=Q7-2
+Added Pin To Net: NetName=DGND Pin=Q8-2
+Added Pin To Net: NetName=BTN_RIGHT Pin=Q8-3
+Added Pin To Net: NetName=DGND Pin=Q9-2
+Added Pin To Net: NetName=BTN_CONFIRM Pin=Q9-3
+Added Pin To Net: NetName=3V3 Pin=R3-2
+Added Pin To Net: NetName=BTN_RIGHT Pin=R4-1
+Added Pin To Net: NetName=3V3 Pin=R4-2
+Added Pin To Net: NetName=BTN_CONFIRM Pin=R7-1
+Added Pin To Net: NetName=3V3 Pin=R7-2
+Added Pin To Net: NetName=DGND Pin=U1-29
+Change Net Name : Old Net Name=DGND New Net Name=BTN_LEFT
+Added Pin To Net: NetName=BTN_1 Pin=J8-5
+Added Pin To Net: NetName=BTN_1 Pin=R49-1
+Added Net: Name=BTN_1
+Added Pin To Net: NetName=BTN_2 Pin=J8-7
+Added Pin To Net: NetName=BTN_2 Pin=R62-1
+Added Net: Name=BTN_2
+Added Pin To Net: NetName=BTN_3 Pin=J8-9
+Added Pin To Net: NetName=BTN_3 Pin=R63-1
+Added Net: Name=BTN_3
+Added Pin To Net: NetName=LED1 Pin=J8-6
+Added Pin To Net: NetName=LED1 Pin=U1-46
+Added Net: Name=LED1
+Added Pin To Net: NetName=LED2 Pin=J8-8
+Added Pin To Net: NetName=LED2 Pin=U1-21
+Added Net: Name=LED2
+Added Pin To Net: NetName=LED3 Pin=J8-10
+Added Pin To Net: NetName=LED3 Pin=U1-22
+Added Net: Name=LED3
+Added Pin To Net: NetName=NetQ7_1 Pin=Q7-1
+Added Pin To Net: NetName=NetQ7_1 Pin=R49-2
+Added Net: Name=NetQ7_1
+Added Pin To Net: NetName=NetQ7_3 Pin=Q7-3
+Added Pin To Net: NetName=NetQ7_3 Pin=R3-1
+Added Net: Name=NetQ7_3
+Added Pin To Net: NetName=NetQ8_1 Pin=Q8-1
+Added Pin To Net: NetName=NetQ8_1 Pin=R62-2
+Added Net: Name=NetQ8_1
+Added Pin To Net: NetName=NetQ9_1 Pin=Q9-1
+Added Pin To Net: NetName=NetQ9_1 Pin=R63-2
+Added Net: Name=NetQ9_1
+Added Class: Name=BTN_[3..1]
+Added Class: Name=LED[3..1]
+Added Member To Class: ClassName=I2C Member=Component J8 IDC-10P
+Added Member To Class: ClassName=POWER Member=Component L2 LED 0805
+Added Member To Class: ClassName=CONTROLLER Member=Component Q7 BC817
+Added Member To Class: ClassName=CONTROLLER Member=Component Q8 BC817
+Added Member To Class: ClassName=CONTROLLER Member=Component Q9 BC817
+Added Member To Class: ClassName=CONTROLLER Member=Component R3 1k
+Added Member To Class: ClassName=POWER Member=Component R6 10k
+Added Rule: Name=Schematic Supply Nets_5

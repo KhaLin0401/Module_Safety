@@ -1,0 +1,7 @@
+Removed Pin From Net: NetName=BTN_LEFT Pin=U1-29
+Change Net Name : Old Net Name=BTN_LEFT New Net Name=DGND
+Added Pin To Net: NetName=BTN_LEFT Pin=Q7-3
+Added Pin To Net: NetName=BTN_LEFT Pin=R3-1
+Added Pin To Net: NetName=BTN_LEFT Pin=U1-29
+Added Net: Name=BTN_LEFT
+Added Rule: Name=Schematic Supply Nets_6
